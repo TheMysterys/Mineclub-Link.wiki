@@ -7,6 +7,6 @@ The main setting you will want to set are:
 - `password`: Account password. (Your password is never shared with me or any other people)
 - `authType`: This needs to be either "microsoft" or "mojang" depending on whether you have migrated your account or not.
 - `webhookURL`: A url to a webhook in your Discord where you want logs to be sent.  
-(A full list of each setting and description can be found in the "[Settings Explained]()" page)
+(A full list of each setting and description can be found in the "[Settings Explained](https://github.com/TheMysterys/Mineclub-Link/wiki/Settings-Explained)" page)
 
 Once you have set the settings you just need to run `npm run start` again and you now have Mineclub Link working on your computer
