@@ -15,4 +15,4 @@ Release versions can sometimes be more stable that using git since most of the b
 
 ---
 Now we move on to setting and running up Mineclub Link.  
-[Next Page]()
+[Next Page](https://github.com/TheMysterys/Mineclub-Link/wiki/Setting-up-Mineclub-Link)
