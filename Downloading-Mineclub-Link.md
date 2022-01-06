@@ -14,5 +14,5 @@ When downloading a release head to https://github.com/TheMysterys/Mineclub-Link/
 Release versions can sometimes be more stable that using git since most of the bugs have been found before making the release. (Note that Pre-releases are slightly less stable than a full release but still stable)
 
 ---
-Now we move on to setting and running up Mineclub Link.
+Now we move on to setting and running up Mineclub Link.  
 [Next Page]()
