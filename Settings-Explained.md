@@ -94,7 +94,7 @@ This setting will toggle whether the set "`pingUserID`' is pinged when you get o
 Accepted Values: `true`, `false`
 
 #### pingUserID:
-This setting is where you set your Discord user ID so you can be pinged.  
+This setting is where you set your Discord user ID so you can be pinged. (If this is empty, even though ping is set to true, no ping will happen)  
 Accepted Values: `"Discord User ID"`
 
 ## mentionAlerts:
