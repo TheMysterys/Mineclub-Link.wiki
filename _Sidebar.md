@@ -1,0 +1,5 @@
+- [Home](https://github.com/TheMysterys/Mineclub-Link/wiki)
+- [Installing NodeJS and Git](https://github.com/TheMysterys/Mineclub-Link/wiki/Installing-NodeJS-and-Git)
+- [Downloading Mineclub Link](https://github.com/TheMysterys/Mineclub-Link/wiki/Downloading-Mineclub-Link)
+  - [Using Git (Recommended)](https://github.com/TheMysterys/Mineclub-Link/wiki/Downloading-Mineclub-Link#using-git-recommended)
+  - [Using Releases (Stable)](https://github.com/TheMysterys/Mineclub-Link/wiki/Downloading-Mineclub-Link#using-releases-stable)
