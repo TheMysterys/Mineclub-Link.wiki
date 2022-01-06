@@ -3,3 +3,5 @@
 - [Downloading Mineclub Link](https://github.com/TheMysterys/Mineclub-Link/wiki/Downloading-Mineclub-Link)
   - [Using Git (Recommended)](https://github.com/TheMysterys/Mineclub-Link/wiki/Downloading-Mineclub-Link#using-git-recommended)
   - [Using Releases (Stable)](https://github.com/TheMysterys/Mineclub-Link/wiki/Downloading-Mineclub-Link#using-releases-stable)
+- [Setting up Mineclub Link](https://github.com/TheMysterys/Mineclub-Link/wiki/Setting-up-Mineclub-Link)
+- [Settings Explained](https://github.com/TheMysterys/Mineclub-Link/wiki/Settings-Explained)
