@@ -1,8 +1,8 @@
 To setup Mineclub Link you need to run 2 commands inside the folder where the code is contained:  
 `npm i` # This is used to download dependencies which allow the code to run.  
-`npm run start` # This will create the settings.js file which is where you can set your login information and toggle different alerts and stats
+`npm run start` # This will create the `settings.js` file which is where you can set your login information and toggle different alerts and stats
 
-The main setting you will want to set are:
+The main settings you will need to set are:
 - `username`: Change this to your email. (or username if on a legacy account)
 - `password`: Account password. (Your password is never shared with me or any other people)
 - `authType`: This needs to be either "microsoft" or "mojang" depending on whether you have migrated your account or not.
