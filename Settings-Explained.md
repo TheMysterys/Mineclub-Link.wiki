@@ -42,7 +42,7 @@ Accepted Values: `"microsoft"`, `"mojang"`
 This setting is where you put your username or email (Depending on what kind of account you have).  
 
 ## password:
-This setting is where you put your password for the account.
+This setting is where you put your password for the account. (Not required if using microsoft `authType`)
 
 ## version:
 This is where you set what version you want to use. Leave blank for auto select.  
